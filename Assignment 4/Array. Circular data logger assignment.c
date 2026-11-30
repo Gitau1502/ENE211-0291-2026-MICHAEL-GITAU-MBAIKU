@@ -4,7 +4,7 @@
 int buf[SIZE], total = 0;
 
 void insert(int val) {
-    buf[total % SIZE] = val; // Wraps around 0, 1, 2, 3, 4 automatically
+    buf[total % SIZE] = val;
     total++;
 }
 
